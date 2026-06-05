@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import profilePhoto from "@assets/IMG_20260605_220821_1780702042204.png";
 
 export function About() {
   const stats = [
@@ -25,16 +26,16 @@ export function About() {
             {/* Profile Card */}
             <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8 mb-10 flex flex-col items-center text-center shadow-xl">
               {/* Avatar with gradient ring */}
-              <div className="p-[3px] rounded-full bg-gradient-to-br from-teal-400 via-emerald-400 to-indigo-500 mb-5 shadow-lg shadow-emerald-500/20">
-                <div className="w-28 h-28 rounded-full bg-gradient-to-br from-emerald-500 to-indigo-600 flex items-center justify-center overflow-hidden">
-                  <span className="text-4xl font-black text-slate-950 select-none">RA</span>
+              <div className="p-[3px] rounded-2xl bg-gradient-to-br from-teal-400 via-emerald-400 to-indigo-500 mb-5 shadow-lg shadow-emerald-500/20">
+                <div className="w-28 h-28 rounded-2xl overflow-hidden">
+                  <img src={profilePhoto} alt="Risqi Apriansah" className="w-full h-full object-cover object-top" />
                 </div>
               </div>
               {/* Name */}
               <h3 className="text-2xl font-bold text-slate-100 mb-1">Risqi Apriansah</h3>
               {/* Subtitle */}
               <p className="text-emerald-400 text-sm font-mono tracking-wide mb-4">
-                Marketing &amp; Administration Enthusiast
+                Marketing, Customer Service, And Administration Enthusiast
               </p>
               {/* Location badge */}
               <span className="inline-flex items-center gap-2 bg-slate-800 border border-slate-700 text-slate-300 text-sm font-medium px-4 py-2 rounded-full">
