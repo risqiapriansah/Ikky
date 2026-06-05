@@ -59,8 +59,7 @@ export function Hero() {
             variants={itemVariants}
             className="text-lg md:text-2xl text-slate-400 max-w-2xl mb-10 leading-relaxed"
           >
-            Marketing & Administration Enthusiast bridging creative strategy with
-            operational excellence to deliver impactful results.
+            Marketing, Customer Service, And Administration Enthusiast
           </motion.p>
 
           <motion.div variants={itemVariants} className="flex flex-wrap gap-4">
@@ -74,13 +73,16 @@ export function Hero() {
               View My Work
               <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
             </button>
-            <button
+            <a
+              href="https://drive.google.com/file/d/1q9q4okfxWLTXd2eK5aVBy13eLbLhaH6d/view?usp=drivesdk"
+              target="_blank"
+              rel="noopener noreferrer"
               className="px-8 py-4 rounded-full bg-transparent border border-slate-700 text-slate-100 font-bold text-lg hover:bg-slate-800 hover:border-slate-600 transition-all flex items-center gap-2"
               data-testid="button-download-resume"
             >
               Resume
               <Download size={20} />
-            </button>
+            </a>
           </motion.div>
         </motion.div>
       </div>
