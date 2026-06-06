@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
 import urologyImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0012_1780715561119.jpg";
+import gaiaverImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0010_1780716615835.jpg";
 
 const projects = [
   {
@@ -28,14 +29,14 @@ const projects = [
   },
   {
     id: 3,
-    title: "Veloce Creative Portfolio",
-    category: "Branding",
-    description: "A sleek visual brand portfolio and persuasive writing exhibit designed for electric vehicle platforms.",
-    tags: ["Brand Copywriting", "Concept Design", "UX Writing", "Creative Direction"],
+    title: "Gaiavera Product Marketing Campaign",
+    category: "Sosial Media Design",
+    description: "A visual branding and marketing campaign for Gaiavera Aloe Vera Gel.",
+    tags: ["Communication", "Canva", "Team Work", "Digital Marketing"],
     duration: "2 Months",
-    role: "Creative Copywriter & Designer",
-    impact: "Secured over $5M in pre-orders",
-    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&q=80&w=800",
+    role: "Graphic Designer Intern",
+    impact: "",
+    image: gaiaverImg,
   },
   {
     id: 4,
