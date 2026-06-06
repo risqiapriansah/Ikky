@@ -6,6 +6,8 @@ import gaiaverImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-t
 import tgrImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0015_1780718160183.jpg";
 import kknImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0020_1780720168865.jpg";
 import pojokImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0004_1780720168893.jpg";
+import sunflowerImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0016_1780721161451.jpg";
+import antologiImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0022_1780721161493.jpg";
 
 const projects = [
   {
@@ -29,6 +31,28 @@ const projects = [
     role: "Graphic Designer Intern",
     impact: "",
     image: gaiaverImg,
+  },
+  {
+    id: 7,
+    title: "Sunflower Nails Booking Platform",
+    category: "College Project",
+    description: "A user-friendly website prototype that helps customers browse nail art catalogs, schedule appointments, and manage bookings effortlessly.",
+    tags: ["Case Study", "Design", "Team Work"],
+    duration: "1 Month",
+    role: "Group Leader & Editor",
+    impact: "",
+    image: sunflowerImg,
+  },
+  {
+    id: 8,
+    title: "Published Short Story Collection",
+    category: "Other",
+    description: "Three short stories selected and published in anthology books by three different independent publishers.",
+    tags: ["Microsoft Word", "Time Management", "Commitment"],
+    duration: "Lifetime",
+    role: "Writer",
+    impact: "",
+    image: antologiImg,
   },
   {
     id: 5,
