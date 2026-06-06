@@ -49,7 +49,7 @@ const projects = [
   },
 ];
 
-const filters = ["All", "Marketing", "Administration", "Branding", "Design"];
+const filters = ["All", "Sosial Media Design", "Articles", "College Project", "Other"];
 
 export function Projects() {
   const [activeFilter, setActiveFilter] = useState("All");
@@ -64,12 +64,9 @@ export function Projects() {
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-8">
           <div className="max-w-2xl">
-            <h2 className="text-3xl md:text-5xl font-bold mb-6 text-slate-100">
-              Selected Work
+            <h2 className="text-3xl md:text-5xl font-bold text-slate-100">
+              Project Gallery
             </h2>
-            <p className="text-slate-400 text-lg">
-              Showcasing strategic solutions across marketing, administration, and design.
-            </p>
           </div>
           
           <div className="flex flex-wrap gap-2">
