@@ -1,13 +1,12 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
-import { IDCard } from "@/components/IDCard";
 
 export function Hero() {
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: { staggerChildren: 0.15, delayChildren: 0.3 },
+      transition: { staggerChildren: 0.15, delayChildren: 0.2 },
     },
   };
 
@@ -19,34 +18,22 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[100dvh] flex flex-col justify-end pb-20 pt-16 overflow-hidden"
+      className="relative min-h-[100dvh] flex items-center pt-20 overflow-hidden"
     >
-      {/* Background blobs */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-[20%] -right-[10%] w-[50%] h-[50%] rounded-full bg-emerald-500/10 blur-[120px]" />
         <div className="absolute -bottom-[20%] -left-[10%] w-[60%] h-[60%] rounded-full bg-indigo-500/10 blur-[150px]" />
         <div className="absolute top-[40%] left-[20%] w-[30%] h-[30%] rounded-full bg-emerald-900/20 blur-[100px]" />
       </div>
 
-      {/* ID Card — absolutely positioned top-left, hanging from navbar */}
-      <motion.div
-        initial={{ opacity: 0, y: -40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
-        className="absolute top-0 left-6 md:left-14 z-20 pt-16"
-      >
-        <IDCard />
-      </motion.div>
-
-      {/* Text content — bottom portion */}
       <div className="container mx-auto px-6 md:px-12 relative z-10">
         <motion.div
           variants={containerVariants}
           initial="hidden"
           animate="visible"
-          className="max-w-3xl"
+          className="max-w-4xl"
         >
-          <motion.div variants={itemVariants} className="mb-4 flex items-center gap-3">
+          <motion.div variants={itemVariants} className="mb-6 flex items-center gap-3">
             <span className="h-[2px] w-12 bg-emerald-500 block" />
             <span className="text-emerald-400 font-medium tracking-wider uppercase text-sm">
               Portfolio
@@ -55,7 +42,7 @@ export function Hero() {
 
           <motion.h1
             variants={itemVariants}
-            className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight text-slate-100 leading-[1.1] mb-5"
+            className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight text-slate-100 leading-[1.1] mb-6"
           >
             Risqi Apriansah.
             <br />
@@ -66,7 +53,7 @@ export function Hero() {
 
           <motion.p
             variants={itemVariants}
-            className="text-lg md:text-2xl text-slate-400 max-w-xl mb-10 leading-relaxed"
+            className="text-lg md:text-2xl text-slate-400 max-w-2xl mb-10 leading-relaxed"
           >
             Marketing, Customer Service, And Administration Enthusiast
           </motion.p>
