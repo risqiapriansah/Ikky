@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
 import urologyImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0012_1780715561119.jpg";
 import gaiaverImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0010_1780716615835.jpg";
+import tgrImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0015_1780718160183.jpg";
 
 const projects = [
   {
@@ -40,14 +41,14 @@ const projects = [
   },
   {
     id: 4,
-    title: "Helios Operational Database",
-    category: "Design",
-    description: "Integrated file index, scheduling matrix, and interactive presentation deck.",
-    tags: ["Logistics", "Document Design", "Interactive Slides", "Workflow Mapping"],
-    duration: "3 Months",
-    role: "Project Coordinator",
-    impact: "Operational booking errors dropped to zero",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
+    title: "Traditional Games & Parenting Initiative",
+    category: "Articles",
+    description: "Creating educational website article that encourages family engagement through traditional games and parenting insights.",
+    tags: ["Communication", "Microsoft Word", "Team Work", "Time Management"],
+    duration: "1 Year",
+    role: "Volunteer Web Content Writer",
+    impact: "",
+    image: tgrImg,
   },
 ];
 
