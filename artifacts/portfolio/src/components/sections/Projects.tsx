@@ -1,18 +1,19 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
+import urologyImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0012_1780715561119.jpg";
 
 const projects = [
   {
     id: 1,
-    title: "Metropolis Marketing Campaign",
-    category: "Marketing",
-    description: "A complete multi-channel campaign layout for a sustainable modern transit service.",
-    tags: ["Campaign Strategy", "SEO Marketing", "Copywriting", "Analytical Reports"],
+    title: "Urology Expert Social Media Campaign",
+    category: "Sosial Media Design",
+    description: "Designing engaging social media content to promote urological health awareness and medical services.",
+    tags: ["Communication", "Canva", "Team Work", "Digital Marketing"],
     duration: "3 Months",
-    role: "Marketing Strategist",
-    impact: "2.4M reach, +180% signup conversion",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800",
+    role: "Graphic Designer Intern",
+    impact: "",
+    image: urologyImg,
   },
   {
     id: 2,
@@ -176,7 +177,7 @@ export function Projects() {
                   {selectedProject.description}
                 </p>
 
-                <div className="grid sm:grid-cols-3 gap-8 pt-8 border-t border-slate-800">
+                <div className="grid sm:grid-cols-2 gap-8 pt-8 border-t border-slate-800">
                   <div>
                     <div className="text-slate-500 text-sm mb-1 uppercase tracking-wider font-bold">Role</div>
                     <div className="text-slate-100 font-medium">{selectedProject.role}</div>
@@ -184,10 +185,6 @@ export function Projects() {
                   <div>
                     <div className="text-slate-500 text-sm mb-1 uppercase tracking-wider font-bold">Duration</div>
                     <div className="text-slate-100 font-medium">{selectedProject.duration}</div>
-                  </div>
-                  <div>
-                    <div className="text-slate-500 text-sm mb-1 uppercase tracking-wider font-bold">Impact</div>
-                    <div className="text-emerald-400 font-bold">{selectedProject.impact}</div>
                   </div>
                 </div>
               </div>
