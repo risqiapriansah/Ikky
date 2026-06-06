@@ -33,7 +33,7 @@ const projects = [
     category: "Sosial Media Design",
     description: "A visual branding and marketing campaign for Gaiavera Aloe Vera Gel.",
     tags: ["Communication", "Canva", "Team Work", "Digital Marketing"],
-    duration: "2 Months",
+    duration: "3 Months",
     role: "Graphic Designer Intern",
     impact: "",
     image: gaiaverImg,
