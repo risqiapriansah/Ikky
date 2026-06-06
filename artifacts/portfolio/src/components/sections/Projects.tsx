@@ -18,17 +18,6 @@ const projects = [
     image: urologyImg,
   },
   {
-    id: 2,
-    title: "Apex Administrative Playbook",
-    category: "Administration",
-    description: "A structured organizational framework designed to unify remote operations teams.",
-    tags: ["Workflow Systems", "Process Tokens", "Technical Writing", "Office Automation"],
-    duration: "4 Months",
-    role: "Administrative Consultant",
-    impact: "Slashed onboarding cycle times by 45%",
-    image: "https://images.unsplash.com/photo-1507925922837-326f12d9354e?auto=format&fit=crop&q=80&w=800",
-  },
-  {
     id: 3,
     title: "Gaiavera Product Marketing Campaign",
     category: "Sosial Media Design",
