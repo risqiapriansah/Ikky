@@ -4,6 +4,8 @@ import { ArrowUpRight, X } from "lucide-react";
 import urologyImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0012_1780715561119.jpg";
 import gaiaverImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0010_1780716615835.jpg";
 import tgrImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0015_1780718160183.jpg";
+import kknImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0020_1780720168865.jpg";
+import pojokImg from "@assets/Portfolio_Risqi_Apriansah_compressed_(1)_pages-to-jpg-0004_1780720168893.jpg";
 
 const projects = [
   {
@@ -27,6 +29,28 @@ const projects = [
     role: "Graphic Designer Intern",
     impact: "",
     image: gaiaverImg,
+  },
+  {
+    id: 5,
+    title: "KKN Anaiwoi Creative Documentation",
+    category: "College Project",
+    description: "Managing publication, documentation, and creative design to strengthen the visibility and communication of KKN activities.",
+    tags: ["Canva", "Figma", "Graphic Design", "Team Work", "Detail-Oriented"],
+    duration: "1 Month",
+    role: "Pubdekdok",
+    impact: "",
+    image: kknImg,
+  },
+  {
+    id: 6,
+    title: "Pojok Mejakursi Educational Content Design",
+    category: "Sosial Media Design",
+    description: "Creating engaging visual content to support final-year students in learning, career preparation, and academic development.",
+    tags: ["Digital Marketing", "Canva", "Figma", "Team Work", "Communication"],
+    duration: "3 Months",
+    role: "Content Designer Intern",
+    impact: "",
+    image: pojokImg,
   },
   {
     id: 4,
