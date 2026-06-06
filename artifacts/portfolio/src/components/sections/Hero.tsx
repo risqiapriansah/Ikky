@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Download } from "lucide-react";
+import { IDCard } from "@/components/IDCard";
 
 export function Hero() {
   const containerVariants = {
@@ -31,60 +32,74 @@ export function Hero() {
       </div>
 
       <div className="container mx-auto px-6 md:px-12 relative z-10">
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          animate="visible"
-          className="max-w-4xl"
-        >
-          <motion.div variants={itemVariants} className="mb-6 flex items-center gap-3">
-            <span className="h-[2px] w-12 bg-emerald-500 block"></span>
-            <span className="text-emerald-400 font-medium tracking-wider uppercase text-sm">
-              Portfolio
-            </span>
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+
+          {/* Left — text content */}
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            animate="visible"
+          >
+            <motion.div variants={itemVariants} className="mb-6 flex items-center gap-3">
+              <span className="h-[2px] w-12 bg-emerald-500 block" />
+              <span className="text-emerald-400 font-medium tracking-wider uppercase text-sm">
+                Portfolio
+              </span>
+            </motion.div>
+
+            <motion.h1
+              variants={itemVariants}
+              className="text-5xl md:text-6xl lg:text-7xl font-black tracking-tight text-slate-100 leading-[1.1] mb-6"
+            >
+              Risqi Apriansah.
+              <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-600">
+                Management Graduate
+              </span>
+            </motion.h1>
+
+            <motion.p
+              variants={itemVariants}
+              className="text-lg md:text-xl text-slate-400 max-w-xl mb-10 leading-relaxed"
+            >
+              Marketing, Customer Service, And Administration Enthusiast
+            </motion.p>
+
+            <motion.div variants={itemVariants} className="flex flex-wrap gap-4">
+              <button
+                onClick={() => {
+                  document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+                }}
+                className="px-8 py-4 rounded-full bg-emerald-500 text-slate-950 font-bold text-lg hover:bg-emerald-400 transition-all flex items-center gap-2 group"
+                data-testid="button-view-work"
+              >
+                View My Work
+                <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+              </button>
+              <a
+                href="https://drive.google.com/file/d/1q9q4okfxWLTXd2eK5aVBy13eLbLhaH6d/view?usp=drivesdk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-8 py-4 rounded-full bg-transparent border border-slate-700 text-slate-100 font-bold text-lg hover:bg-slate-800 hover:border-slate-600 transition-all flex items-center gap-2"
+                data-testid="button-download-resume"
+              >
+                Resume
+                <Download size={20} />
+              </a>
+            </motion.div>
           </motion.div>
 
-          <motion.h1
-            variants={itemVariants}
-            className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight text-slate-100 leading-[1.1] mb-6"
+          {/* Right — interactive ID card */}
+          <motion.div
+            initial={{ opacity: 0, x: 60 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
+            className="hidden lg:flex justify-center items-start pt-8"
           >
-            Risqi Apriansah.
-            <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-emerald-600">
-              Management Graduate
-            </span>
-          </motion.h1>
-
-          <motion.p
-            variants={itemVariants}
-            className="text-lg md:text-2xl text-slate-400 max-w-2xl mb-10 leading-relaxed"
-          >
-            Marketing, Customer Service, And Administration Enthusiast
-          </motion.p>
-
-          <motion.div variants={itemVariants} className="flex flex-wrap gap-4">
-            <button
-              onClick={() => {
-                document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
-              }}
-              className="px-8 py-4 rounded-full bg-emerald-500 text-slate-950 font-bold text-lg hover:bg-emerald-400 transition-all flex items-center gap-2 group"
-              data-testid="button-view-work"
-            >
-              View My Work
-              <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-            </button>
-            <a
-              href="https://drive.google.com/file/d/1q9q4okfxWLTXd2eK5aVBy13eLbLhaH6d/view?usp=drivesdk"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-4 rounded-full bg-transparent border border-slate-700 text-slate-100 font-bold text-lg hover:bg-slate-800 hover:border-slate-600 transition-all flex items-center gap-2"
-              data-testid="button-download-resume"
-            >
-              Resume
-              <Download size={20} />
-            </a>
+            <IDCard />
           </motion.div>
-        </motion.div>
+
+        </div>
       </div>
     </section>
   );
