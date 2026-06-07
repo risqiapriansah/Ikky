@@ -203,6 +203,10 @@
   & .shadow-2xl { box-shadow: 0 25px 50px -12px rgba(0,0,0,0.12); }
   & .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); }
 
+  /* ── Project section heading & filters follow light mode ── */
+  & #projects h2 { color: #0f172a; }
+  & #projects .text-slate-400:not([class*="bg-slate-900"]):not([class*="bg-slate-800"]) { color: #64748b; }
+
   /* ── Project cards stay dark in light mode ── */
   & #projects .bg-slate-900 { background-color: #0f172a; }
   & #projects .bg-slate-800 { background-color: #1e293b; }
