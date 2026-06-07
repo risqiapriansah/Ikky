@@ -1,28 +1,39 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
+import aisyaImg from "@assets/Screenshot_2026-06-07-10-35-06-162_com.linkedin.android-edit_1780799873025.jpg";
+import tasyaImg from "@assets/Screenshot_2026-06-07-10-35-42-309_com.linkedin.android-edit_1780799873087.jpg";
+import jessicaImg from "@assets/Screenshot_2026-06-07-10-36-07-505_com.linkedin.android-edit_1780799873128.jpg";
+import tgrImg from "@assets/Screenshot_2026-06-07-10-36-28-522_com.linkedin.android-edit_1780799873161.jpg";
 
 const testimonials = [
   {
     id: 1,
-    text: "Risqi has an exceptional ability to write copy that converts. His strategic approach to our campaigns significantly elevated our brand messaging.",
-    author: "Sarah Jenkins",
-    role: "VP of Brand Operations, Zenith Systems",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150&h=150",
+    text: "Risqi is proactive, he's often proposing fresh ideas and innovative improvements that substantially enrich our deliverables. He's also demonstrated openness to feedback, utilizing it as an opportunity to continuously grow and refine his work. In addition, his commitment to timelines and profesionalism ensures all tasks are completed to a high standard of quality.",
+    author: "Aisyaaliy Prianto",
+    role: "Ex-Manager Divija Creative And Design Division",
+    image: aisyaImg,
   },
   {
     id: 2,
-    text: "The administrative workflows and document playbooks Risqi established resolved key bottlenecks we didn't even know we had. Highly recommended.",
-    author: "Marcus Vance",
-    role: "Chief of Staff, Apex Labs",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150&h=150",
+    text: "Beyond his technical skills, Risqi consistently delivered high-quality work, managed progress effectively in weekly meetings, and maintained a strong alignment with our brand identity. His ability to translate ideas into compelling visuals makes him a valuable asset to any creative or marketing team. I highly recommend him for roles in content design, branding, and social media marketing!",
+    author: "Tasya Augustiya",
+    role: "CEO of Pojok MejaKursi",
+    image: tasyaImg,
   },
   {
     id: 3,
-    text: "Risqi executed our digital launch campaigns with outstanding attention to detail. A rare talent who understands both the creative and analytical sides of marketing.",
-    author: "Elena Rostova",
-    role: "Director of Marketing, Metropolis Brand Corp",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150&h=150",
+    text: "Throughout his internship, Risqi consistently demonstrated strong creativity, a high sense of responsibility, and impressive design skills for an intern. He effectively translated concepts into engaging visuals that aligned well with the company's brand identity. His designs were not only aesthetically pleasing but also impactful in delivering messages across various digital promotional needs.",
+    author: "Jessica Veronica Silalahi",
+    role: "Ex-Project Manager at IHM Indonesia",
+    image: jessicaImg,
+  },
+  {
+    id: 4,
+    text: "Risqi adalah pribadi yang tepat waktu, kreatif dan mampu mengemban tanggungjawab menulis. Selama kurang lebih 1 tahun bergabung menjadi penulis www.tgrcampaign.com, Risqi telah menyelesaikan 7 artikel riset tentang permainan tradisional.",
+    author: "Traditional Games Return",
+    role: "Social Culture Community",
+    image: tgrImg,
   },
 ];
 
@@ -41,12 +52,14 @@ export function Testimonials() {
 
   return (
     <section className="py-24 bg-slate-900/30 relative overflow-hidden">
-      {/* Decorative gradient */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-emerald-500/5 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="container mx-auto px-6 md:px-12 relative z-10">
         <div className="max-w-4xl mx-auto">
-          <div className="flex justify-center mb-12">
+          <div className="flex flex-col items-center mb-12 gap-3">
+            <p className="text-slate-400 text-sm font-semibold uppercase tracking-widest">
+              Mentor Recommendation
+            </p>
             <div className="w-16 h-16 rounded-full bg-slate-900 flex items-center justify-center border border-slate-800">
               <Quote className="text-emerald-500" size={28} />
             </div>
@@ -62,7 +75,7 @@ export function Testimonials() {
                 transition={{ duration: 0.5 }}
                 className="w-full text-center"
               >
-                <p className="text-2xl md:text-4xl font-medium text-slate-100 leading-relaxed mb-10">
+                <p className="text-xl md:text-2xl font-medium text-slate-100 leading-relaxed mb-10">
                   "{testimonials[currentIndex].text}"
                 </p>
                 <div className="flex flex-col items-center gap-4">
@@ -100,7 +113,7 @@ export function Testimonials() {
               </button>
             </div>
           </div>
-          
+
           <div className="flex justify-center gap-2 mt-8">
             {testimonials.map((_, i) => (
               <button
