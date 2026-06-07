@@ -5,7 +5,7 @@ export function Experience() {
     {
       role: "Website Content Writer",
       company: "Traditional Games Return",
-      period: "Des 2024 – Nov 2024",
+      period: "Des 2024 – Nov 2025",
       type: "Volunteer",
     },
     {
